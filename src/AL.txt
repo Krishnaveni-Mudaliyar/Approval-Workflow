@@ -1,0 +1,12 @@
+Approval-Workflow - Object IDs
+ID Range: 50000 to 50050
+
+| Object Type     | ID    | Object Name                      |
+|-----------------|-------|----------------------------------|
+| Table Extension | 50000 | Customer Extension               |
+| Page Extension  | 50000 | CustomerCardExt                  |
+| Enum            | 50000 | Customer Approval Status         |
+| Codeunit        | 50000 | Customer Approval Management     |
+| Codeunit        | 50001 | Customer Approval Events         |
+| Codeunit        | 50002 | Customer Approval Mgt. Tests     |
+|                 |       |                                  |
